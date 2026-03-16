@@ -1,0 +1,9 @@
+variable "vpc_id" {}
+
+variable "subnet1" {}
+
+variable "subnet2" {}
+
+variable "alb_sg" {}
+
+variable "instance_ids" {}
