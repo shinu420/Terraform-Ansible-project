@@ -13,6 +13,28 @@ The entire setup is automated — no manual AWS console configuration.
 
 ---
 
+## 📁 Infrastructure Structure
+
+```text
+terraform-infrastructure/
+│
+├── modules/
+│   ├── alb/
+│   ├── ec2/
+│   ├── security/
+│   └── vpc/
+│
+├── main.tf
+├── provider.tf
+├── variables.tf
+├── terraform.tfvars
+└── .terraform.lock.hcl
+
+ansible/
+│
+├── deploy.yml
+└── inventory
+```
 ## 🏗️ Architecture
 
 The infrastructure includes:
